@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚠️ CLASSIFIED - EYES ONLY ⚠️
+#
 ### TJU Environmental Engineering Research Team | NASA Space Apps Challenge 2026
 **Abandoned but not Forgotten: NASA's Discarded Equipment on the Moon and Mars**
 
